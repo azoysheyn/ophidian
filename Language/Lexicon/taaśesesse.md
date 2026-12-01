@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: taaśesesse
-cyrillic: таащэсэссэ
+cyrillic: фаащэсэссэ
 pos: verbs
 meaning: to be born
 verb_type: "[[Type I]]"

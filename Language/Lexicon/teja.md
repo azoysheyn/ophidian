@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: teja
-cyrillic: тэхьа
+cyrillic: фэхьа
 pos: nouns
 meaning: eggs as food
 verb_type:

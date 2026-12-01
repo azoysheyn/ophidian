@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: -xeta
-cyrillic: хэта
+cyrillic: хэфа
 pos: numerals
 meaning: one
 verb_type:

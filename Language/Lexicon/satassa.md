@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: satassa
-cyrillic: сатасса
+cyrillic: сафасса
 pos: verbs
 meaning: to call
 verb_type: "[[Type I]]"

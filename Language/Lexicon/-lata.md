@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: -lata
-cyrillic: лата
+cyrillic: лафа
 pos: numerals
 meaning: three
 verb_type:

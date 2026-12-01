@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: -teșșa
-cyrillic: тэшша
+cyrillic: фэшша
 pos: adjectives
 meaning: yellow
 verb_type:

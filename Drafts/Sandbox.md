@@ -92,8 +92,8 @@ river = sejeșa
 road, path = seșeci		
 		
 		
-cetissa / сьэтисса	to call	
-cetixxa / сьэтихха	to be called	rzecethixxa thica — my name is mitia/thisya (i'm called)
+cetissa / сьэфисса	to call	
+cetixxa / сьэфихха	to be called	rzecethixxa thica — my name is mitia/thisya (i'm called)
 		
 sata	from es. nomo	alb. emri / nje emer → hetti / ljetti / ljerzrzi
 satassa	to call	

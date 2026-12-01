@@ -1,6 +1,6 @@
 ---
 type: affix
-cyrillic: тэхьэ
+cyrillic: фэхьэ
 meaning: "[[Class 4]]"
 etym:
 examples:

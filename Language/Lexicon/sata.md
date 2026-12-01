@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: sata
-cyrillic: сата
+cyrillic: сафа
 pos: nouns
 meaning: a name
 verb_type:

@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: tarra
-cyrillic: тажжа
+cyrillic: фажжа
 pos: nouns
 meaning: door
 verb_type:

@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: terece
-cyrillic: тэжэсьэ
+cyrillic: фэжэсьэ
 pos: nouns
 meaning: bird, small flying animal
 verb_type:

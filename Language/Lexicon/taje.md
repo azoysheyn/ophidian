@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: taje
-cyrillic: тахьэ
+cyrillic: фахьэ
 pos: nouns
 meaning: root
 verb_type:

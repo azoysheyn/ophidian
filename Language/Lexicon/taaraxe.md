@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: taaraxe
-cyrillic: таажахэ
+cyrillic: фаажахэ
 pos: nouns
 meaning: morning
 verb_type:

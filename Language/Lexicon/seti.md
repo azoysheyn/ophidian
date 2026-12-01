@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: seti
-cyrillic: сэти
+cyrillic: сэфи
 pos: nouns
 meaning: a tongue
 verb_type:

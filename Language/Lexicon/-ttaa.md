@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: -ttaa
-cyrillic: ттаа
+cyrillic: ффаа
 pos: numerals
 meaning: two
 verb_type:

@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: tassa
-cyrillic: тасса
+cyrillic: фасса
 pos: verbs
 meaning: to do
 verb_type: "[[Type I]]"

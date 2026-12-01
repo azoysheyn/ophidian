@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: taagatahha
-cyrillic: таагатаььа
+cyrillic: фаагафаььа
 pos: verbs
 meaning: to die
 verb_type: "[[Type II]]"

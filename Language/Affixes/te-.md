@@ -1,6 +1,6 @@
 ---
 type: affix
-cyrillic: тэ
+cyrillic: фэ
 meaning: "[[Class 3]]"
 etym:
 examples:

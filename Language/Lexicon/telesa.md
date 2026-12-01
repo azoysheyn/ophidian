@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: telesa
-cyrillic: тэлэса
+cyrillic: фэлэса
 pos: nouns
 meaning: window
 verb_type:

@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: gatahha
-cyrillic: гатаььа
+cyrillic: гафаььа
 pos: verbs
 meaning: to be dead
 verb_type: "[[Type II]]"

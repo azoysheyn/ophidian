@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: -tira
-cyrillic: тиша
+cyrillic: фиша
 pos: adjectives
 meaning: white
 verb_type:

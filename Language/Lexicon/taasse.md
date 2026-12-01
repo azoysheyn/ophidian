@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: taasse
-cyrillic: таассэ
+cyrillic: фаассэ
 pos: verbs
 meaning: to begin
 verb_type: "[[Type I]]"

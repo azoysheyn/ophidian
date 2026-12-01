@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: gatassa
-cyrillic: гатасса
+cyrillic: гафасса
 pos: verbs
 meaning: to kill
 verb_type: "[[Type I]]"

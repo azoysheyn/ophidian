@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: hattaa
-cyrillic: ьаттаа
+cyrillic: ьаффаа
 pos: pronouns
 meaning: other
 verb_type:

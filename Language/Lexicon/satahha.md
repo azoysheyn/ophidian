@@ -1,7 +1,7 @@
 ---
 type: lexeme
 lemma: satahha
-cyrillic: сатаььа
+cyrillic: сафаььа
 pos: verbs
 meaning: to be called
 verb_type: "[[Type II]]"
