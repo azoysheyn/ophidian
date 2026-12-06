@@ -254,7 +254,7 @@ i want to eat two eggs
 reqeșesse śa-seșesse teja tettaa 
 
 o, hear the sound of this language!
-heeharaxxa ri śahisa-ji hara!
+heeharaxxa ri śahisaji hara!
 
 tejeșșa tejeha tejeteșșa
 all the yellow eggs

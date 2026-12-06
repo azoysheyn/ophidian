@@ -15,3 +15,6 @@ tags: [lexeme]
 ---
 
 This is a postposition, unlike *xaa*, which is a preposition.
+
+It is written together with the word before it: *hehisa sisaji* "north wind",
+lit. "wind of the north"; *ssi'iji* "whose". Never with a hyphen.
